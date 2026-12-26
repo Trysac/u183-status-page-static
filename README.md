@@ -29,6 +29,15 @@ const html = renderPage(doc, { now: new Date() });
 console.log(html);
 ```
 
+## Command line
+
+Run it from a clone of this repository:
+
+```sh
+npm ci && npm run build
+node dist/bin.js status.json -o index.html
+```
+
 ## Public API
 
 - `parseStatus(json: string, opts?: { maxLength?: number }): StatusDoc`: Validates JSON structure, types, and limits.
